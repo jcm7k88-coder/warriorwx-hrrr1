@@ -52,7 +52,7 @@ function loadFrame(index, timestamp) {
     image.onerror = () => reject(index);
 
     image.src =
-      BASE_URL + index + ".gif?t=" + timestamp;
+      BASE_URL + index + ".gif";
   });
 }
 
